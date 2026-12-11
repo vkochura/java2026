@@ -4,3 +4,4 @@ target/
 out/
 .env
 .env.*
+data/
